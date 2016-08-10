@@ -3,6 +3,8 @@
 ![](https://pp.vk.me/c630725/v630725355/543c6/-aoHAVvimO0.jpg)
 
 ## dev env preparation
+add pidgey.py from https://github.com/E7su/pidgey
+
 `$ cd bot`                              # change to concrete project
 
 `$ pip install virtualenv`              # read http://www.unix-lab.org/posts/virtualenv/
