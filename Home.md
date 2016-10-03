@@ -1,4 +1,4 @@
-# Welcome to the pidgeotto wiki!
+# Welcome to the pidgeot wiki!
 
 ![](https://pp.vk.me/c630725/v630725355/543c6/-aoHAVvimO0.jpg)
 
